@@ -1,4 +1,4 @@
-# Student Performance Management System
+# ACADEMIC RECORD & PROGRESS TRACKING SYSTEM 
 
 A console-based Java application to manage student records and evaluate academic performance.
 
